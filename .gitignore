@@ -1,0 +1,16 @@
+# Contenido recuperado íntegro: el README local contiene una bandera de la sala.
+02-Reconocimiento/git-dump/
+02-Reconocimiento/byte-lotus-source/
+
+# Evidencias locales y artefactos con secretos.
+05-Evidencias/privado/*
+!05-Evidencias/privado/.gitkeep
+**/user.txt
+**/root.txt
+**/id_rsa
+**/*.key
+**/*.pem
+**/*.kdbx
+
+# Fuentes de composición de la portada; se publica el PNG final.
+LAB-022-ROOM-404-cover.svg
