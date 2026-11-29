@@ -1,0 +1,7 @@
+0f13550 initial Byte Lotus guest platform
+ README.md  |  6 ++++++
+ app.js     |  8 ++++++++
+ index.html | 52 ++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 3 files changed, 66 insertions(+)
+
+Nota: resumen del historial recuperado durante la práctica.
