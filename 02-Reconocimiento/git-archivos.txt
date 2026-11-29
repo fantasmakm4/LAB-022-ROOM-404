@@ -1,0 +1,7 @@
+Archivos recuperados del repositorio:
+
+app.js
+index.html
+README.md
+
+El directorio git-dump/ con los archivos íntegros se conserva localmente y está excluido de Git porque README.md contiene la bandera de la sala.
